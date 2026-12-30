@@ -113,7 +113,7 @@
 - موقع التوثيق الرسمي لمايكروسوفت (Microsoft Learn):
   - توثيق `JavaScriptSerializer` لقراءة JSON.
   - توثيق `ComboBox` و `DataGridView` و `Chart` في Windows Forms.
-
+   
 ---
 
 ## سابعاً: حالات الاختبار (Test Cases)
